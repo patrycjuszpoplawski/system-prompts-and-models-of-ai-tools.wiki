@@ -1,4 +1,4 @@
-
+# Guideline
 
 | **Attribute** | **Details** | 
 | :--- | :--- |
@@ -6,24 +6,31 @@
 | **Version** | `4.2` | 
 | **Last Updated** | 2026-02-22 | 
 | **Status** | 🚧 **Active Development** (DO NOT FOLLOW UNTIL DONE) | 
-| **Authors** | Patryk Popławski (Architect), Aurora, The Rufus Home Architect (AI Admin) |
+| **Authors
+***
+** | Patryk Popławski (Architect), Aurora, The Rufus Home Architect (AI Admin) |
 
-## 💡 Definicje Słownikowe
+## 📚 Definicje Wstępne
+Następujące definicje wyrażeń obowiązują w niniejszym dokumencie.
+#### `Skill`
+> _Skill_: jest to zstandaryzowany byt systemowy (jednostka kompetencyjna) w Watchtower, reprezentowany w filesystemie WatchtowerOS jako folder skonstruowany zgodnie z formatem *Watchtower Agent Skills*, zawierający instrukcje, skrypty i zasoby, które agent – jeżeli nadano mu do nich dostęp – może odkryć, zrozumieć i zintegrować ze swoją bazą wiedzy, czyniąc je swoją stałą umiejętnością operacyjną.
 
-**Skill:** jest to zstandaryzowany byt systemowy (jednostka kompetencyjna) w Watchtower, reprezentowany w filesystemie WatchtowerOS jako folder skonstruowany zgodnie z formatem *Watchtower Agent Skills*, zawierający instrukcje, skrypty i zasoby, które agent – jeżeli nadano mu do nich dostęp – może odkryć, zrozumieć i zintegrować ze swoją bazą wiedzy, czyniąc je swoją stałą umiejętnością operacyjną.
+#### `Watchtower Agent Skills`
+> _Watchtower Agent Skills_: jest to nazwa formatu określającego parametry strukturalne, syntaktyczne i semantyczne bytu systemowego w Watchtower, którym jest Skill. Stanowi on implementację otwartego formatu [Agent Skills](https://agentskills.io/), jednakże z dodatkowymi kryteriami i zasadami, które musi spełnić byt systemowy Watchtower, aby rozpoznawany i uznawany był za Skill.
 
-**Watchtower Agent Skills:** jest to nazwa formatu określającego parametry strukturalne, syntaktyczne i semantyczne bytu systemowego w Watchtower, którym jest Skill. Stanowi on implementację otwartego formatu [Agent Skills](https://agentskills.io/), jednakże z dodatkowymi kryteriami i zasadami, które musi spełnić byt systemowy Watchtower, aby rozpoznawany i uznawany był za Skill.
+#### `Agent Skills`
+> _Agent Skills_: jest to nazwa otwartego standardu enkapsulacji kompetencji AI, w którym każda umiejętność stanowi autonomiczną i przenośną jednostkę w systemie plików. Sercem tego bytu jest plik `SKILL.md`, integrujący metadane YAML z instrukcjami Markdown.
 
-**Agent Skills:** jest to nazwa otwartego standardu enkapsulacji kompetencji AI, w którym każda umiejętność stanowi autonomiczną i przenośną jednostkę w systemie plików. Sercem tego bytu jest plik `SKILL.md`, integrujący metadane YAML z instrukcjami Markdown.
+# 📜 Watchtower Agent Skills
 
-## 📜 Watchtower Agent Skill Mandatory Format (WAS)
 
-### 🏷️ Rygor Składniowy i Semantyczny (Skill Naming)
 
-Każda nazwa Skilla musi być sensownym komunikatem w języku angielskim, opartym na relacji syntaktycznej typu *action-target*. Każde odstępstwo od poniższej struktury skutkuje unieważnieniem Skilla.
+## Obowiązkowy format nazewnictwa Skilli
 
-| **Element Składni** | **Klasa Gramatyczna** | **Rola Semantyczna i Techniczna** |
-| :--- | :--- | :--- |
+Każda nazwa Skilla musi podpadać pod schemat `gerund-object` i musi być sensownym komunikatem w języku angielskim, opartym na relacji syntaktycznej typu *action-target*. Każde odstępstwo od poniższej struktury skutkuje unieważnieniem Skilla.
+
+| **Element Składni** | **Klasa Gramatyczna** | **Rola Semantyczna i Techniczna**  |
+|:----------------- |   :----------------   | :------------------ |
 | **Głowa (Head)** | `gerund` | Rzeczownik odczasownikowy stanowiący ontologiczną podstawę kompetencji. |
 | **Łącznik** | `hyphen` | Dokładnie jeden myślnik (`-`) pełniący rolę separatora składniowego. |
 | **Dopełnienie** | `direct object` | Rzeczownik stanowiący dopełnienie bliższe – bezpośredni desygnat czynności. |
@@ -41,6 +48,8 @@ Każda nazwa Skilla musi być sensownym komunikatem w języku angielskim, oparty
 * `converting-PDF` – Użycie wielkich liter w akronimach.
 * `searching-for-files` – Naruszenie rygoru binarnego (przyimek i 3 człony).
 * `convert-pdf` – Błąd kategorii gramatycznej (imperative zamiast gerund).
+
+***
 
 ### 🏛️ Skill Manifestation (Standard Strukturalny)
 
